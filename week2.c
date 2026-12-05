@@ -62,18 +62,20 @@
 
 // ********* exercises *********
 
-int main(void){
-    int n = 5;
-    int nums[n-1];
-    printf("Enter the elements: ");
-    for(int i = 0; i < n; i++){
-        scanf("%d",&nums[i]);
-    }
+// int main(void){
+//     int n = 5;
+//     int nums[n-1];
+//     printf("Enter the elements: ");
+//     for(int i = 0; i < n; i++){
+//         scanf("%d",&nums[i]);
+//     }
     
-    printf("Elements in reverse order:");
-    for(int j = n; j > 0; j--){
-        printf("%d, ",nums[j-1]);
-    }
-    printf("\n");
-    return 0;
-}
+//     printf("Elements in reverse order:");
+//     for(int j = n; j > 0; j--){
+//         printf("%d, ",nums[j-1]);
+//     }
+//     printf("\n");
+//     return 0;
+// }
+
+
