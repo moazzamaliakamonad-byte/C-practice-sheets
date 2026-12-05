@@ -12,26 +12,28 @@
 
 // example 1: above the average
 
-#define MAX 100
+// #define MAX 100
 
-int main(void){
-    int nums[MAX];
-    int n;
-    printf("How many numbers (1-%d)? ", MAX);
-    if(scanf("%d", &n) != 1 || n < 1 || n > MAX) return 1;
+// int main(void){
+//     int nums[MAX];
+//     int n;
+//     printf("How many numbers (1-%d)? ", MAX);
+//     if(scanf("%d", &n) != 1 || n < 1 || n > MAX) return 1;
 
-    for(int i = 0; i < n; i++){
-        if(scanf("%d", &nums[i]) != 1) return 1;
-    }
+//     for(int i = 0; i < n; i++){
+//         if(scanf("%d", &nums[i]) != 1) return 1;
+//     }
 
-    long sum = 0;
-    for(int i = 0; i < n; i++) sum += nums[i];
-    double avg = (double)sum / n;
+//     long sum = 0;
+//     for(int i = 0; i < n; i++) sum += nums[i];
+//     double avg = (double)sum / n;
 
-    int above = 0;
-    for(int i = 0; i < n; i++){
-        if(nums[i] > avg) above++;
-    }
-    printf("average %.2f, %d numbers above it\n", avg, above);
-    return 0;
-}
+//     int above = 0;
+//     for(int i = 0; i < n; i++){
+//         if(nums[i] > avg) above++;
+//     }
+//     printf("average %.2f, %d numbers above it\n", avg, above);
+//     return 0;
+// }
+
+
