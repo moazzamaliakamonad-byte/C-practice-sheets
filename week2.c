@@ -55,3 +55,8 @@ int main(void){
     }
     return 0;
 }
+// the digit itself is the position of the counter. This is called a frequency array or counting array.
+
+// C does not check indexes. nums[150] on a 100-element array compile and accesses memory 150 x 4 bytes from the start, memory that belongs to something else. This is undefined behaviour: c standards says nothig about it.
+
+
