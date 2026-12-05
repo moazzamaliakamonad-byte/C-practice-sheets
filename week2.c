@@ -37,3 +37,21 @@
 // }
 
 
+// example 2: Counting witha an array
+
+int main(void){
+    long n;
+    if (scanf("%ld", &n) != 1) return 1;
+    if (n < 0) n = -n;
+
+    int count[10] = {0};
+    do{
+        count[n % 10]++;
+        n /= 10;
+    } while(n > 0);
+
+    for (int d = 0; d < 10; d++){
+        if(count[d] > 0) printf("%d appears %d times(s)\n", d, count[d]);
+    }
+    return 0;
+}
