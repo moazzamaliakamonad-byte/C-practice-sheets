@@ -39,24 +39,41 @@
 
 // example 2: Counting witha an array
 
-int main(void){
-    long n;
-    if (scanf("%ld", &n) != 1) return 1;
-    if (n < 0) n = -n;
+// int main(void){
+//     long n;
+//     if (scanf("%ld", &n) != 1) return 1;
+//     if (n < 0) n = -n;
 
-    int count[10] = {0};
-    do{
-        count[n % 10]++;
-        n /= 10;
-    } while(n > 0);
+//     int count[10] = {0};
+//     do{
+//         count[n % 10]++;
+//         n /= 10;
+//     } while(n > 0);
 
-    for (int d = 0; d < 10; d++){
-        if(count[d] > 0) printf("%d appears %d times(s)\n", d, count[d]);
-    }
-    return 0;
-}
+//     for (int d = 0; d < 10; d++){
+//         if(count[d] > 0) printf("%d appears %d times(s)\n", d, count[d]);
+//     }
+//     return 0;
+// }
 // the digit itself is the position of the counter. This is called a frequency array or counting array.
 
 // C does not check indexes. nums[150] on a 100-element array compile and accesses memory 150 x 4 bytes from the start, memory that belongs to something else. This is undefined behaviour: c standards says nothig about it.
 
 
+// ********* exercises *********
+
+int main(void){
+    int n = 5;
+    int nums[n-1];
+    printf("Enter the elements: ");
+    for(int i = 0; i < n; i++){
+        scanf("%d",&nums[i]);
+    }
+    
+    printf("Elements in reverse order:");
+    for(int j = n; j > 0; j--){
+        printf("%d, ",nums[j-1]);
+    }
+    printf("\n");
+    return 0;
+}
