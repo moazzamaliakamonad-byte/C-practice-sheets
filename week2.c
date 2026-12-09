@@ -79,18 +79,30 @@
 // }
 
 
+// int main(void){
+//     int nums[10] = {1,2,3,4,5,6,7,8,9,10};
+//     int min = nums[0];
+//     int max = nums[0];
+//     int maxIndex = 0;
+//     int minIndex = 0;
+//     for(int i = 0; i < 10; i++){
+//         if(nums[i] > max){ max = nums[i]; maxIndex = i;}
+//         if(nums[i] < min){ min = nums[i]; minIndex = i;}
+//     }
+//     printf("Maximum number is: %d at index %d\n", max, maxIndex);
+//     printf("Minimum number is: %d at index %d\n",min, minIndex);  
+//     return 0;
+// }
+
+
 int main(void){
-    int nums[10] = {1,2,3,4,5,6,7,8,9,10};
-    int min = nums[0];
-    int max = nums[0];
-    int maxIndex = 0;
-    int minIndex = 0;
+    int nums[10] = {1,3,4,2,4,6,2,6,34,6};
+    int target = 6;
+    int count = 0;
     for(int i = 0; i < 10; i++){
-        if(nums[i] > max){ max = nums[i]; maxIndex = i;}
-        if(nums[i] < min){ min = nums[i]; minIndex = i;}
+        if(nums[i] == target) count++;
     }
-    printf("Maximum number is: %d at index %d\n", max, maxIndex);
-    printf("Minimum number is: %d at index %d\n",min, minIndex);  
+
+    printf("The number %d appears %d times in array\n", target, count);
     return 0;
 }
-
