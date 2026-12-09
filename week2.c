@@ -142,22 +142,22 @@
 // }
 
 
-#include <stdio.h>
 
-int main(void) {
-    int count[26] = {0};
-    int c;
+// int main(void) {
+//     int count[26] = {0};
+//     int c;
 
-    while ((c = getchar()) != '\n' && c != EOF) {
-        if (c >= 'a' && c <= 'z') {
-            count[c - 'a']++;
-        }
-    }
-    for (int i = 0; i < 26; i++) {
-        if (count[i] > 0) {
-            printf("%c: %d\n", 'a' + i, count[i]);
-        }
-    }
+//     while ((c = getchar()) != '\n' && c != EOF) {
+//         if (c >= 'a' && c <= 'z') {
+//             count[c - 'a']++;
+//         }
+//     }
+//     for (int i = 0; i < 26; i++) {
+//         if (count[i] > 0) {
+//             printf("%c: %d\n", 'a' + i, count[i]);
+//         }
+//     }
+//     return 0;
+// }
 
-    return 0;
-}
+
