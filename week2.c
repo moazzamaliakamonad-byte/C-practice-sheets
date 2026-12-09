@@ -106,3 +106,39 @@
 //     printf("The number %d appears %d times in array\n", target, count);
 //     return 0;
 // }
+
+
+
+// int main(void){
+//     int nums[10] = {0};
+//     int evens[10] = {0};
+//     int oddIndexValues[10] = {0};
+//     int evenCount = 0;
+//     int oddCount = 0;
+//     printf("Enter 10 values: \n");
+//     for( int i = 0; i < 10; i++){
+//         scanf("%d", &nums[i]);
+//         if(nums[i] % 2 == 0){
+//             evens[evenCount] = nums[i];
+//             evenCount++;
+//         }
+//         if(i % 2 != 0){
+//             oddIndexValues[oddCount] = nums[i];
+//             oddCount++;
+//         }
+//     }
+//     printf("Even values: \n");
+//     for(int i = 0; i < evenCount; i++){
+//         printf("%d, ", evens[i]);
+//     }
+//     printf("\n");
+
+//     printf("values at odd indexes: \n");
+//     for (int i = 0; i < oddCount; i++){
+//         printf("%d, ", oddIndexValues[i]);
+//     }
+//     printf("\n");
+//     return 0;
+// }
+
+
