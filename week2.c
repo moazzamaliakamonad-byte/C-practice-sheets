@@ -161,3 +161,38 @@
 // }
 
 
+// int main(void){
+//     int original[10] = {1,2,3,4,5,6,7,8,9,10};
+//     int copy[10] = {0};
+
+//     for(int i = 0; i < 10; i++){
+//         copy[i] = original[i];
+//     }
+
+//     printf("Original array:\n");
+//     for(int i = 0; i < 10; i++){
+//         printf("%d, ",original[i]);
+//     }
+//     printf("\n");
+    
+//     printf("The copy array:\n");
+//     for(int i = 0; i < 10; i++){
+//         printf("%d, ",copy[i]);
+//     }
+//     printf("\n");
+    
+//     printf("The copy array after incriment to each element:\n");
+//     for(int i = 0; i < 10; i++){
+//         printf("%d, ", copy[i] += 1);
+//     }
+//     printf("\n");
+    
+//     printf("Original array:\n");
+//     for(int i = 0; i < 10; i++){
+//         printf("%d, ",original[i]);
+//     }
+//     printf("\n");
+//     return 0;
+// }
+
+
