@@ -211,18 +211,20 @@
 
 // linear search:
 
-int main(void){
-    int nums[10] = {1,2,3,4,5,6,7,8,9,10};
-    int target = 9;
-    int found_at = -1;
+// int main(void){
+//     int nums[10] = {1,2,3,4,5,6,7,8,9,10};
+//     int target = 9;
+//     int found_at = -1;
     
-    for(int i = 0; i < 10; i++){
-        if(nums[i] == target) {found_at = i; break;}
-    }
-    if(found_at > 0){
-        printf("Found at index %d\n", found_at);
-    }else{
-        printf("Does not exist in search array\n");
-    }
-    return 0;
-}
+//     for(int i = 0; i < 10; i++){
+//         if(nums[i] == target) {found_at = i; break;}
+//     }
+//     if(found_at > 0){
+//         printf("Found at index %d\n", found_at);
+//     }else{
+//         printf("Does not exist in search array\n");
+//     }
+//     return 0;
+// }
+
+
