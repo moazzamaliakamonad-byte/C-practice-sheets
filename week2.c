@@ -228,3 +228,23 @@
 // }
 
 
+// int main(void){
+//     int nums[5] = {1,2,3,4,5};
+//     int temp = 0;
+//     int n = sizeof(nums) / sizeof(nums[0]);
+
+//     for(int i = 0, j =  n - 1; i < j; i++, j--){
+//         temp = nums[i];
+//         nums[i] = nums[j];
+//         nums[j] = temp;
+//     }
+
+//     printf("The reversed array: \n");
+//     for(int i = 0; i < 5; i++){
+//         printf("%d, ", nums[i]);
+//     }
+//     printf("\n");
+//     return 0;
+// }
+
+
