@@ -228,6 +228,8 @@
 // }
 
 
+// swapping and reversing in place
+
 // int main(void){
 //     int nums[5] = {1,2,3,4,5};
 //     int temp = 0;
@@ -243,6 +245,28 @@
 //     for(int i = 0; i < 5; i++){
 //         printf("%d, ", nums[i]);
 //     }
+//     printf("\n");
+//     return 0;
+// }
+
+
+// selection sort
+
+// int main(void){
+//     int a[] = {5, 3, 8, 1};
+//     int n = sizeof a / sizeof a[0];
+
+//     for(int i = 0; i < n -1; i++){
+//         int min_i = i;
+//         for(int j = i + 1; j < n; j++){
+//             if(a[j] < a[min_i]) min_i = j;
+//         }
+//         int tmp = a[i];
+//         a[i] = a[min_i];
+//         a[min_i] = tmp;
+//     }
+    
+//     for(int i = 0; i < n; i++) printf("%d ",a[i]);
 //     printf("\n");
 //     return 0;
 // }
