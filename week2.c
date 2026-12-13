@@ -272,3 +272,37 @@
 // }
 
 
+// **********************exercises***************
+
+// int main(void){
+//     int n = 0;
+//     int target = 0;
+//     printf("Enter the number of elements: \n");
+//     scanf("%d", &n);
+//     int nums[n];
+    
+//     printf("Enter the elements: \n");
+//     for(int i = 0; i < n ; i++){
+//         scanf("%d", &nums[i]);
+//     }
+
+//     printf("Enter a target number: \n");
+//     scanf("%d", &target);
+
+//     int found = 0;
+//     int i = 0;
+
+//     for(i = 0; i < n; i++){
+//         if(nums[i] == target){
+//             found = 1;
+//             break;
+//         }
+//     }
+
+//     if(found > 0){
+//         printf("target found at index %d\n",i);
+//     }else{
+//         printf("not found\n");
+//     }
+//     return 0;
+// }
