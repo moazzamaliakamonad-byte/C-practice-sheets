@@ -306,3 +306,24 @@
 //     }
 //     return 0;
 // }
+
+
+//************* Selection sort************
+
+
+int main(void) {
+    int a[] = {5, 3, 8, 1};
+    int n = sizeof a / sizeof a[0];
+
+    for (int i = 0; i < n - 1; i++) {
+        int min_i = i;                       /* index of smallest so far */
+        for (int j = i + 1; j < n; j++) {
+            if (a[j] < a[min_i]) min_i = j;
+        }
+        int tmp = a[i]; a[i] = a[min_i]; a[min_i] = tmp;
+    }
+
+    for (int i = 0; i < n; i++) printf("%d ", a[i]);
+    printf("\n");
+    return 0;
+}
