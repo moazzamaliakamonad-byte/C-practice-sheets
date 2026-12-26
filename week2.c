@@ -357,29 +357,50 @@
 
 // Finding second largest in single pass
 
-int main(void){
-    int a[] = {9, 6, 4, 7, 3, 5, 9, 2};
-    int n = sizeof a / sizeof a[0];
-    int largest = a[0];
-    int second_largest = 0;
+// int main(void){
+//     int a[] = {9, 6, 4, 7, 3, 5, 9, 2};
+//     int n = sizeof a / sizeof a[0];
+//     int largest = a[0];
+//     int second_largest = 0;
 
-    for(int i = 0; i < n; i++){
-        if(a[i] > largest) {
-            second_largest = largest;
-            largest = a[i];
-        }else if(a[i] > second_largest && a[i] < largest){
-            second_largest = a[i];
-        }
+//     for(int i = 0; i < n; i++){
+//         if(a[i] > largest) {
+//             second_largest = largest;
+//             largest = a[i];
+//         }else if(a[i] > second_largest && a[i] < largest){
+//             second_largest = a[i];
+//         }
             
+//     }
+
+//     printf("The array: \n");
+//     for(int i = 0; i< n; i++){
+//         printf("%d ",a[i]);
+//     }
+//     printf("\n");
+
+//     printf("The largest number is: %d\n", largest);
+//     printf("The second largest number is: %d\n", second_largest);
+//     return 0;
+// }
+
+
+
+// sorting in decending order just by switching one charater
+
+int main(void) {
+    int a[] = {5, 3, 8, 1};
+    int n = sizeof a / sizeof a[0];
+
+    for (int i = 0; i < n - 1; i++) {
+        int min_i = i;                       /* index of smallest so far */
+        for (int j = i + 1; j < n; j++) {
+            if (a[j] > a[min_i]) min_i = j;           // here chaged < to >
+        }
+        int tmp = a[i]; a[i] = a[min_i]; a[min_i] = tmp;
     }
 
-    printf("The array: \n");
-    for(int i = 0; i< n; i++){
-        printf("%d ",a[i]);
-    }
+    for (int i = 0; i < n; i++) printf("%d ", a[i]);
     printf("\n");
-
-    printf("The largest number is: %d\n", largest);
-    printf("The second largest number is: %d\n", second_largest);
     return 0;
 }
