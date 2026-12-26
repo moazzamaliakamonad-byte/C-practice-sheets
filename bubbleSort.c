@@ -28,3 +28,18 @@ int main(void) {
 
     return 0;
 }
+
+
+// Check whether an array is sorted, stopping at the first element that's out of order
+
+// int main(void){
+//     int a[] = {1, 2, 3, 5, 4, 6, 7, 8};
+//     int n = sizeof a / sizeof a[0];
+//     for(int i = 0; i < n; i++){
+//         if(a[i] > a[i + 1]){
+//             printf("First out of order elements are at index %d and %d\n", i, i + 1);
+//             break;
+//         }
+//     }
+//     return 0;
+// }
