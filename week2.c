@@ -328,27 +328,58 @@
 //     return 0;
 // }
 
+// reversing in place using double variable loop
+
+// int main(void){
+//     int a[] = {1, 2, 3, 4, 5, 6, 7, 8, 9};
+//     int n = sizeof a / sizeof a[0];
+
+//     printf("Original array: \n");
+//     for(int i = 0; i < n; i++){
+//         printf("%d ", a[i]);
+//     }
+//     printf("\n");
+
+//     for(int i = 0, j = n-1; i < j; i++, j--){
+//         int temp = a[i];
+//         a[i] = a[j];
+//         a[j] = temp;
+//     }
+
+//     printf("Reversed array: \n");
+//     for(int i = 0; i < n; i++){
+//         printf("%d ", a[i]);
+//     }
+//     printf("\n");
+//     return 0;
+// }
+
+
+// Finding second largest in single pass
 
 int main(void){
-    int a[] = {1, 2, 3, 4, 5, 6, 7, 8, 9};
+    int a[] = {9, 6, 4, 7, 3, 5, 9, 2};
     int n = sizeof a / sizeof a[0];
+    int largest = a[0];
+    int second_largest = 0;
 
-    printf("Original array: \n");
     for(int i = 0; i < n; i++){
-        printf("%d ", a[i]);
+        if(a[i] > largest) {
+            second_largest = largest;
+            largest = a[i];
+        }else if(a[i] > second_largest && a[i] < largest){
+            second_largest = a[i];
+        }
+            
+    }
+
+    printf("The array: \n");
+    for(int i = 0; i< n; i++){
+        printf("%d ",a[i]);
     }
     printf("\n");
 
-    for(int i = 0, j = n-1; i < j; i++, j--){
-        int temp = a[i];
-        a[i] = a[j];
-        a[j] = temp;
-    }
-
-    printf("Reversed array: \n");
-    for(int i = 0; i < n; i++){
-        printf("%d ", a[i]);
-    }
-    printf("\n");
+    printf("The largest number is: %d\n", largest);
+    printf("The second largest number is: %d\n", second_largest);
     return 0;
 }
