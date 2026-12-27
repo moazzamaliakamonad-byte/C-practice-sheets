@@ -54,24 +54,35 @@
 // }
 
 
-#define R 5
-#define C 5
 
-int main(void) {
-    char g[R][C];
-    for (int r = 0; r < R; r++)
-        for (int c = 0; c < C; c++) g[r][c] = '.';
-    g[0][0] = '#'; g[0][1] = '#'; g[1][0] = '#';
+#define R 3
+#define C 3
 
-    int r = 0, c = 0, around = 0;
-    for (int dr = -1; dr <= 1; dr++) {
-        for (int dc = -1; dc <= 1; dc++) {
-            if (dr == 0 && dc == 0) continue;           /* skip the cell itself */
-            int nr = r + dr, nc = c + dc;
-            if (nr < 0 || nr >= R || nc < 0 || nc >= C) continue; /* off the board */
-            if (g[nr][nc] == '#') around++;
+int main(void){
+    int a[R][C]={0};
+
+    printf("Enter the elements of 3 x 3 matrix: \n");
+    for(int i = 0; i < R; i++){
+        for(int j = 0; j < C; j++){
+            scanf("%d", &a[i][j]);
         }
+        printf("\n");
     }
-    printf("cell (%d,%d) has %d '#' neighbours\n", r, c, around);
+
+    for(int r = 0; r < R; r++){
+        int rsum = 0;
+        for(int c = 0; c < C; c++){
+            rsum += a[r][c];
+        }
+        printf("sum of row %d is %d\n", r+1, rsum);
+    }
+    
+    for(int c = 0; c < C; c++){
+        int csum = 0;
+        for(int r = 0; r < R; r++){
+            csum += a[r][c];
+        }
+        printf("sum of columns %d is %d\n", c+1, csum);
+    }
     return 0;
 }
