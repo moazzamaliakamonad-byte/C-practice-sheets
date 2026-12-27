@@ -55,34 +55,60 @@
 
 
 
-#define R 3
+// #define R 3
+// #define C 3
+
+// int main(void){
+//     int a[R][C]={0};
+
+//     printf("Enter the elements of 3 x 3 matrix: \n");
+//     for(int i = 0; i < R; i++){
+//         for(int j = 0; j < C; j++){
+//             scanf("%d", &a[i][j]);
+//         }
+//         printf("\n");
+//     }
+
+//     for(int r = 0; r < R; r++){
+//         int rsum = 0;
+//         for(int c = 0; c < C; c++){
+//             rsum += a[r][c];
+//         }
+//         printf("sum of row %d is %d\n", r+1, rsum);
+//     }
+    
+//     for(int c = 0; c < C; c++){
+//         int csum = 0;
+//         for(int r = 0; r < R; r++){
+//             csum += a[r][c];
+//         }
+//         printf("sum of columns %d is %d\n", c+1, csum);
+//     }
+//     return 0;
+// }
+
+
+#define R 2
 #define C 3
-
 int main(void){
-    int a[R][C]={0};
+    int a[R][C] = {
+        {1, 2, 3},
+        {4, 5, 6},
+    };
 
-    printf("Enter the elements of 3 x 3 matrix: \n");
-    for(int i = 0; i < R; i++){
-        for(int j = 0; j < C; j++){
-            scanf("%d", &a[i][j]);
-        }
-        printf("\n");
-    }
+    int T[C][R] = {0};
 
     for(int r = 0; r < R; r++){
-        int rsum = 0;
         for(int c = 0; c < C; c++){
-            rsum += a[r][c];
+            T[c][r] = a[r][c];
         }
-        printf("sum of row %d is %d\n", r+1, rsum);
     }
-    
+
     for(int c = 0; c < C; c++){
-        int csum = 0;
         for(int r = 0; r < R; r++){
-            csum += a[r][c];
+            printf("%4d", T[c][r]);
         }
-        printf("sum of columns %d is %d\n", c+1, csum);
+        printf("\n");
     }
     return 0;
 }
