@@ -154,32 +154,59 @@
 // 3 x 3 matrix multiplied by itself
 
 
+// #define R 3
+// #define C 3
+
+// int main(void){
+//     int a[R][C] = {
+//         {1,2,3},
+//         {4,5,6},
+//         {7,8,9}
+//     };
+
+//     int B[R][C] = {0};
+
+//     for(int i = 0; i < R; i++){
+//         for(int j = 0; j < C; j++){
+//             for(int k = 0; k < C; k++){
+//                 B[i][j] += a[i][k] * a[k][j]; 
+//             }
+//         }
+//     }
+
+//     for(int r = 0; r < R; r++){
+//         for(int c = 0; c < C; c++){
+//             printf("%4d", B[r][c]);
+//         }
+//         printf("\n");
+//     }
+
+//     return 0;
+// }
+
+
+
+
+// sum of main diagonal of matrix
+
 #define R 3
 #define C 3
-
 int main(void){
     int a[R][C] = {
         {1,2,3},
         {4,5,6},
         {7,8,9}
     };
-
-    int B[R][C] = {0};
-
+    int sum = 0;
     for(int i = 0; i < R; i++){
         for(int j = 0; j < C; j++){
-            for(int k = 0; k < C; k++){
-                B[i][j] += a[i][k] * a[k][j]; 
+            if(i == j){
+                sum += a[i][j];
             }
         }
     }
 
-    for(int r = 0; r < R; r++){
-        for(int c = 0; c < C; c++){
-            printf("%4d", B[r][c]);
-        }
-        printf("\n");
-    }
+    printf("Sum of diagonal is: %d\n", sum);
 
     return 0;
 }
