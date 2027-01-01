@@ -189,24 +189,41 @@
 
 // sum of main diagonal of matrix
 
-#define R 3
-#define C 3
-int main(void){
-    int a[R][C] = {
-        {1,2,3},
-        {4,5,6},
-        {7,8,9}
-    };
-    int sum = 0;
-    for(int i = 0; i < R; i++){
-        for(int j = 0; j < C; j++){
-            if(i == j){
-                sum += a[i][j];
-            }
-        }
-    }
+// #define R 3
+// #define C 3
+// int main(void){
+//     int a[R][C] = {
+//         {2,2,3},
+//         {4,5,6},
+//         {7,8,9}
+//     };
+//     int sum = 0;
+//     for(int i = 0; i < R; i++){
+//         sum += a[i][i];
+//     }
 
-    printf("Sum of diagonal is: %d\n", sum);
+//     printf("Sum of diagonal is: %d\n", sum);
 
-    return 0;
-}
+//     return 0;
+// }
+
+
+// sum of other diagonal of matrix
+
+// #define R 3
+// #define C 3
+// int main(void){
+//     int a[R][C] = {
+//         {1,2,4},
+//         {4,5,6},
+//         {7,8,9}
+//     };
+//     int sum = 0;
+//     for(int i = 0; i < R; i++){    
+//         sum += a[i][C - 1 -i];
+//     }
+
+//     printf("Sum of diagonal is: %d\n", sum);
+
+//     return 0;
+// }
