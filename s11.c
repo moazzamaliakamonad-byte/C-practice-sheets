@@ -88,27 +88,62 @@
 // }
 
 
-#define R 2
+// transpose of a matrix
+
+
+// #define R 2
+// #define C 3
+// int main(void){
+//     int a[R][C] = {
+//         {1, 2, 3},
+//         {4, 5, 6},
+//     };
+
+//     int T[C][R] = {0};
+
+//     for(int r = 0; r < R; r++){
+//         for(int c = 0; c < C; c++){
+//             T[c][r] = a[r][c];
+//         }
+//     }
+
+//     for(int c = 0; c < C; c++){
+//         for(int r = 0; r < R; r++){
+//             printf("%4d", T[c][r]);
+//         }
+//         printf("\n");
+//     }
+//     return 0;
+// }
+
+
+// checking 3 x 3 matrix is symmetric or not
+
+
+#define R 3
 #define C 3
+
 int main(void){
     int a[R][C] = {
-        {1, 2, 3},
-        {4, 5, 6},
+        {8,2,3},
+        {4,5,2},
+        {7,0,9}
     };
-
-    int T[C][R] = {0};
-
+    int symmetric = 1;
     for(int r = 0; r < R; r++){
         for(int c = 0; c < C; c++){
-            T[c][r] = a[r][c];
+            if(a[r][c] != a[c][r]){
+                symmetric = 0;
+                break;
+            }
         }
+        if(!symmetric) break;
     }
 
-    for(int c = 0; c < C; c++){
-        for(int r = 0; r < R; r++){
-            printf("%4d", T[c][r]);
-        }
-        printf("\n");
+    if(symmetric == 1){
+        printf("Matrix is symmetric.\n");
+    }else{
+        printf("Matrix is not symmteric\n");
     }
     return 0;
 }
