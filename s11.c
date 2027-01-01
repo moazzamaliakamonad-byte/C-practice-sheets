@@ -120,30 +120,66 @@
 // checking 3 x 3 matrix is symmetric or not
 
 
+// #define R 3
+// #define C 3
+
+// int main(void){
+//     int a[R][C] = {
+//         {8,2,3},
+//         {4,5,2},
+//         {7,0,9}
+//     };
+//     int symmetric = 1;
+//     for(int r = 0; r < R; r++){
+//         for(int c = 0; c < C; c++){
+//             if(a[r][c] != a[c][r]){
+//                 symmetric = 0;
+//                 break;
+//             }
+//         }
+//         if(!symmetric) break;
+//     }
+
+//     if(symmetric == 1){
+//         printf("Matrix is symmetric.\n");
+//     }else{
+//         printf("Matrix is not symmteric\n");
+//     }
+//     return 0;
+// }
+
+
+
+
+// 3 x 3 matrix multiplied by itself
+
+
 #define R 3
 #define C 3
 
 int main(void){
     int a[R][C] = {
-        {8,2,3},
-        {4,5,2},
-        {7,0,9}
+        {1,2,3},
+        {4,5,6},
+        {7,8,9}
     };
-    int symmetric = 1;
-    for(int r = 0; r < R; r++){
-        for(int c = 0; c < C; c++){
-            if(a[r][c] != a[c][r]){
-                symmetric = 0;
-                break;
+
+    int B[R][C] = {0};
+
+    for(int i = 0; i < R; i++){
+        for(int j = 0; j < C; j++){
+            for(int k = 0; k < C; k++){
+                B[i][j] += a[i][k] * a[k][j]; 
             }
         }
-        if(!symmetric) break;
     }
 
-    if(symmetric == 1){
-        printf("Matrix is symmetric.\n");
-    }else{
-        printf("Matrix is not symmteric\n");
+    for(int r = 0; r < R; r++){
+        for(int c = 0; c < C; c++){
+            printf("%4d", B[r][c]);
+        }
+        printf("\n");
     }
+
     return 0;
 }
